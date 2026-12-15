@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MNTN — a hiking guide for your next mountain adventure." />
+  <title>MNTN | Hiking Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="MNTN home">MNTN</a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#gear">Equipment</a><a href="#about">About us</a><a href="#blog">Blog</a>
+    </nav>
+    <a class="account-link" href="#footer"><span class="user-icon">◉</span> Account</a>
+  </header>
+
+  <aside class="social-rail" aria-label="Social links">
+    <span>Follow us</span><a href="https://www.instagram.com/" aria-label="Instagram">◎</a><a href="https://twitter.com/" aria-label="Twitter">𝕏</a>
+  </aside>
+  <aside class="page-progress" aria-label="Page sections">
+    <a href="#top" class="active">Start</a><a href="#about">01</a><a href="#gear">02</a><a href="#map">03</a><i></i>
+  </aside>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> A HIKING GUIDE</p>
+        <h1 id="hero-title">Be Prepared For<br> The Mountains<br> And Beyond!</h1>
+        <a class="scroll-link" href="#about">scroll down <span>↓</span></a>
+      </div>
+      <div class="hero-bottom-fade"></div>
+    </section>
+
+    <div class="content-wrap">
+      <section class="feature feature-one" id="about">
+        <div class="feature-copy">
+          <span class="number">01</span><p class="eyebrow"><span></span> GET STARTED</p>
+          <h2>What level of hiker<br> are you?</h2>
+          <p class="body-copy">Determining what level of hiker you are can be an important tool when planning future hikes. This hiking level guide will help you plan hikes according to different hike ratings set by various websites like All Trails and Modern Hiker. What type of hiker are you — novice, moderate, advanced moderate, expert, or expert backpacker?</p>
+          <a class="read-more" href="#gear">read more <span>→</span></a>
+        </div>
+        <div class="feature-image image-one"><img src="assets/images/hiker.webp" alt="A hiker walking along a green mountain ridge"></div>
+      </section>
+
+      <section class="feature feature-two" id="gear">
+        <div class="feature-image image-two"><img src="assets/images/gear.webp" alt="Hiker standing on a rocky mountain overlooking the Alps"></div>
+        <div class="feature-copy">
+          <span class="number">02</span><p class="eyebrow"><span></span> HIKING ESSENTIALS</p>
+          <h2>Picking the right<br> Hiking Gear!</h2>
+          <p class="body-copy">The nice thing about beginning hiking is that you don't really need any special gear, you can probably get away with things you already have. Let's start with clothing. A typical mistake hiking beginners make is wearing jeans and regular clothes, which will get heavy and chafe if they get sweaty or wet.</p>
+          <a class="read-more" href="#map">read more <span>→</span></a>
+        </div>
+      </section>
+
+      <section class="feature feature-three" id="map">
+        <div class="feature-copy">
+          <span class="number">03</span><p class="eyebrow"><span></span> WHERE YOU GO IS THE KEY</p>
+          <h2>Understand Your<br> Map &amp; Timing</h2>
+          <p class="body-copy">To start, print out the hiking guide and map. If it's raining, throw them in a Zip-Lock bag. Read over the guide, study the map, and have a good idea of what to expect. I like to know what my next landmark is as I hike. For example, I'll read the guide and know that say, in a mile, I make a right turn at the junction.</p>
+          <a class="read-more" href="#footer">read more <span>→</span></a>
+        </div>
+        <div class="feature-image image-three"><img src="assets/images/compass.webp" alt="Hiker holding a compass while looking across mountain ranges"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="footer-brand"><a class="brand" href="#top">MNTN</a><p>Get out there &amp; discover your next<br> slope, mountain &amp; destination!</p><small>Copyright 2026 MNTN, Inc. Terms &amp; Privacy</small></div>
+    <div class="footer-column" id="blog"><h3>More on The Blog</h3><a href="#about">About MNTN</a><a href="#gear">Contributors &amp; Writers</a><a href="#map">Write For Us</a><a href="mailto:hello@mntn.example">Contact Us</a><a href="#footer">Privacy Policy</a></div>
+    <div class="footer-column"><h3>More on MNTN</h3><a href="#about">The Team</a><a href="#gear">Jobs</a><a href="#map">Press</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
